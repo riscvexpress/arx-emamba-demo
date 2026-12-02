@@ -1,0 +1,19 @@
+#CFLAGS += -DASSERT_WHEN_MALLOC_FAILS
+
+USE_FAKEFILE=true
+
+#USE_FREERTOS=true
+
+#USE_NPX=true
+
+#USE_GENERATED=false
+
+## To set CFLAGS manually
+
+#CFLAGS_RELEASE
+#CFLAGS_DEBUG
+#CFLAGS_PROFILE
+
+
+## DO NOT uncomment the lines below.
+#USE_GENERATED=true
