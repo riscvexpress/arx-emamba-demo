@@ -1,8 +1,8 @@
-## AI RISC-V eXpress
+# RISC-V eXpress
 
-**AI RISC-V eXpress (ARX)** is an extension of RVX that incorporates AI functionality.
+**RISC-V eXpress (RVX)** is an integrated hardware–software framework for developing MCU-class RISC-V SoCs with user-defined hardware accelerators.
 
-[https://riscvexpress.github.io/arx](https://riscvexpress.github.io/arx)
+[https://riscvexpress.github.io](https://riscvexpress.github.io)
 
 <!-- local -->
 
@@ -54,3 +54,47 @@ make update
 ```
 
 <!-- local -->
+
+## RISC-V eXpress
+
+**RISC-V eXpress (RVX)** is an integrated hardware–software framework for developing MCU-class RISC-V SoCs with user-defined hardware accelerators.
+
+[https://riscvexpress.github.io](https://riscvexpress.github.io)
+
+## Prerequisites
+
+### Linux
+
+`make`, `curl` (or `wget`), and `git`
+
+### Windows
+
+Install `git` and `make` with [Scoop](https://scoop.sh) in PowerShell.
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+scoop install git make
+```
+
+## Install
+
+Run the following in the top directory of this repository.
+
+```sh
+git submodule init    # register the submodules
+git submodule update  # fetch the submodules (e.g. rvx_install)
+make install_python   # install Python 3.9 into ./.rvx_venv (recommended)
+make setup_python     # select the Python to use
+make check_python     # confirm the selected Python
+make install          # download and set up the RVX modules
+```
+
+Then set up the environment.
+
+- Linux: run `source ./rvx_setup.sh` in every new terminal.
+- Windows: open a new terminal.
+
+If `make install` fails with `No rule to make target 'install'`, the submodules are missing. Run `git submodule update --init` and try again.
+
+The installation manual is available on the homepage.

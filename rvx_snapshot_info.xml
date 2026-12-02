@@ -1,17 +1,17 @@
 <?xml version="1.0" ?>
 <version_info>
-  <snapshot.taken>2026-12-01-14-58</snapshot.taken>
-  <snapshot.source>/home/kshan/xarvis/arx-modules</snapshot.source>
-  <snapshot.url>git@github.com:riscvexpress/arx-modules.git</snapshot.url>
+  <snapshot.taken>2026-12-02-16-11</snapshot.taken>
+  <snapshot.source>/home/kshan/xarvis/rvx-beta</snapshot.source>
+  <snapshot.url>git@github.com:riscvexpress/rvx-beta.git</snapshot.url>
   <snapshot.branch>main</snapshot.branch>
-  <snapshot.commit>54014e1</snapshot.commit>
-  <snapshot.date>2026-12-01-12-55</snapshot.date>
+  <snapshot.commit>e4bd76b</snapshot.commit>
+  <snapshot.date>2026-12-02-16-04</snapshot.date>
   <snapshot.modified>no</snapshot.modified>
   <rvx_install.source>rvx_install</rvx_install.source>
   <rvx_install.url>https://github.com/riscvexpress/rvx_install.git</rvx_install.url>
   <rvx_install.branch></rvx_install.branch>
-  <rvx_install.commit>b8c0902</rvx_install.commit>
-  <rvx_install.date>2026-11-25-15-05</rvx_install.date>
+  <rvx_install.commit>0f4145b</rvx_install.commit>
+  <rvx_install.date>2026-12-02-13-08</rvx_install.date>
   <rvx_install.modified>no</rvx_install.modified>
   <rvx_util.source>rvx_util</rvx_util.source>
   <rvx_util.url>https://github.com/riscvexpress/rvx_util.git</rvx_util.url>
@@ -25,23 +25,23 @@
   <rvx_binary.commit>7a56b6f</rvx_binary.commit>
   <rvx_binary.date>2026-10-16-14-22</rvx_binary.date>
   <rvx_binary.modified>no</rvx_binary.modified>
-  <rvx_synthesizer.source>/home/kshan/xarvis/rvx_synthesizer-87fd24e</rvx_synthesizer.source>
+  <rvx_synthesizer.source>/home/kshan/xarvis/rvx_synthesizer-e00d345</rvx_synthesizer.source>
   <rvx_synthesizer.url>https://github.com/riscvexpress/rvx_synthesizer_linux.git</rvx_synthesizer.url>
   <rvx_synthesizer.branch></rvx_synthesizer.branch>
-  <rvx_synthesizer.commit>87fd24e</rvx_synthesizer.commit>
-  <rvx_synthesizer.date>2026-11-25-13-45</rvx_synthesizer.date>
+  <rvx_synthesizer.commit>e00d345</rvx_synthesizer.commit>
+  <rvx_synthesizer.date>2026-12-02-15-52</rvx_synthesizer.date>
   <rvx_synthesizer.modified>no</rvx_synthesizer.modified>
   <rvx_devkit.source>rvx_devkit</rvx_devkit.source>
   <rvx_devkit.url>https://github.com/riscvexpress/rvx_devkit.git</rvx_devkit.url>
   <rvx_devkit.branch>main</rvx_devkit.branch>
-  <rvx_devkit.commit>bdf9896</rvx_devkit.commit>
-  <rvx_devkit.date>2026-11-25-13-29</rvx_devkit.date>
+  <rvx_devkit.commit>391e264</rvx_devkit.commit>
+  <rvx_devkit.date>2026-12-02-15-51</rvx_devkit.date>
   <rvx_devkit.modified>no</rvx_devkit.modified>
   <rvx_ssw.source>rvx_ssw</rvx_ssw.source>
   <rvx_ssw.url>https://github.com/riscvexpress/rvx_ssw.git</rvx_ssw.url>
   <rvx_ssw.branch>main</rvx_ssw.branch>
-  <rvx_ssw.commit>fe38d1f</rvx_ssw.commit>
-  <rvx_ssw.date>2026-11-25-13-29</rvx_ssw.date>
+  <rvx_ssw.commit>e8ea516</rvx_ssw.commit>
+  <rvx_ssw.date>2026-12-02-15-51</rvx_ssw.date>
   <rvx_ssw.modified>no</rvx_ssw.modified>
   <rvx_hwlib_basic.source>rvx_hwlib_basic</rvx_hwlib_basic.source>
   <rvx_hwlib_basic.url>https://github.com/riscvexpress/rvx_hwlib_basic.git</rvx_hwlib_basic.url>
@@ -55,17 +55,10 @@
   <rvx_platform_example.commit>a6b9118</rvx_platform_example.commit>
   <rvx_platform_example.date>2026-11-16-16-02</rvx_platform_example.date>
   <rvx_platform_example.modified>no</rvx_platform_example.modified>
-  <rvx_hwlib_special.source>hwlib_special</rvx_hwlib_special.source>
   <rvx_imp_class.source>rvx_imp_class</rvx_imp_class.source>
   <rvx_imp_class.url>https://github.com/riscvexpress/rvx_imp_class.git</rvx_imp_class.url>
   <rvx_imp_class.branch>main</rvx_imp_class.branch>
   <rvx_imp_class.commit>e3706ec</rvx_imp_class.commit>
   <rvx_imp_class.date>2026-11-25-13-30</rvx_imp_class.date>
   <rvx_imp_class.modified>no</rvx_imp_class.modified>
-  <arx_api.source>arx_api</arx_api.source>
-  <arx_api.url>https://gitlab.com/ones-ai/arx-api.git</arx_api.url>
-  <arx_api.branch>main</arx_api.branch>
-  <arx_api.commit>a5828b1</arx_api.commit>
-  <arx_api.date>2026-11-06-07-36</arx_api.date>
-  <arx_api.modified>no</arx_api.modified>
 </version_info>

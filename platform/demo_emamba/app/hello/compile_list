@@ -1,0 +1,4 @@
+all:./src
+all:./include
+all:../../user/api
+all:../../user/api/edge_video_system

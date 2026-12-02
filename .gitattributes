@@ -1,6 +1,8 @@
 * text=auto eol=lf
+
 *.bat text eol=crlf
 *.cmd text eol=crlf
+
 # Binary files - never apply eol/text conversion (avoids corruption on windows checkout)
 *.so      binary
 *.so.*    binary
@@ -15,4 +17,3 @@
 *.png     binary
 *.jpg     binary
 *.jpeg    binary
-*.edf filter=lfs diff=lfs merge=lfs -text
